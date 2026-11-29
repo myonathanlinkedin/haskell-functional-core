@@ -1,0 +1,13 @@
+{
+  "topic": "Marmot, an Alternative Go Compiler",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-11-29T23:02:56.119439+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "types.hs",
+    "engine.hs",
+    "main.hs"
+  ]
+}
