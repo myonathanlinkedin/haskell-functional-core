@@ -1,0 +1,12 @@
+{
+  "topic": "Efficient Cache Attacks on AES, and Countermeasures",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-01T21:01:35.910425+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
