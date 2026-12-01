@@ -1,0 +1,12 @@
+{
+  "topic": "Edge-Colored Clustering with Soft-Penalized Node Deletions",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-01T17:10:14.938852+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
