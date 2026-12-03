@@ -1,0 +1,12 @@
+{
+  "topic": "Linearizability: a correctness condition for concurrent objects",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-03T11:02:38.306905+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
