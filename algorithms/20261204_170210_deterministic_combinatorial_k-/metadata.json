@@ -1,0 +1,13 @@
+{
+  "topic": "Deterministic Combinatorial k-Dyck Edit Distance in O(n)+widetilde O (k\u00b3\u207e Time)",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-04T17:02:10.500819+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "types.hs",
+    "engine.hs",
+    "main.hs"
+  ]
+}
