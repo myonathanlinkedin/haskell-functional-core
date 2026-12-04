@@ -1,0 +1,12 @@
+{
+  "topic": "One Helicity Flip and the Complexity of Gluon and Graviton Tree Amplitudes",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-04T11:02:08.296751+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
