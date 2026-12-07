@@ -1,0 +1,12 @@
+{
+  "topic": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-07T02:02:07.512068+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
