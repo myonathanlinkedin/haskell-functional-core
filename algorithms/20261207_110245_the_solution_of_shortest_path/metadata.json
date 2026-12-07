@@ -1,0 +1,12 @@
+{
+  "topic": "The solution of shortest path and critical path in directed graph",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-07T11:02:45.001305+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
