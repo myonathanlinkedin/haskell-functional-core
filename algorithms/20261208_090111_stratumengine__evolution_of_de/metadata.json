@@ -1,0 +1,12 @@
+{
+  "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-08T09:01:11.996391+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
