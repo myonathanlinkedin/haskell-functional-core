@@ -1,0 +1,12 @@
+{
+  "topic": "Sampling-based algorithms for optimal motion planning",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-09T14:02:52.231138+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
