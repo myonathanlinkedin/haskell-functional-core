@@ -1,0 +1,11 @@
+{
+  "topic": "Bloom Filter with MurmurHash3 Hash Functions",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-12T11:03:47.711063+00:00",
+  "source_file": "types.hs",
+  "files": [
+    "types.hs"
+  ]
+}
