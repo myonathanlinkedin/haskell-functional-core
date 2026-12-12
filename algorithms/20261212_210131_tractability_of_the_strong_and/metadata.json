@@ -1,0 +1,12 @@
+{
+  "topic": "Tractability of the Strong and Weak Graph Distance Under Novel Parameterizations",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-12T21:01:31.548124+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
