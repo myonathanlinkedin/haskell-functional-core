@@ -1,0 +1,12 @@
+{
+  "topic": "On the Maximum F F \u2010Free Induced Subgraphs in Kt K \u209c \u2010Free Graphs",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-13T23:02:45.727148+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
