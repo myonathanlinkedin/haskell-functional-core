@@ -1,0 +1,12 @@
+{
+  "topic": "On the Evolutionary of Bloom Filter False Positives",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-14T17:02:52.626824+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
