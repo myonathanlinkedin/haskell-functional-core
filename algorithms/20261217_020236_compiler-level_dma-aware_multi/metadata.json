@@ -1,0 +1,12 @@
+{
+  "topic": "Compiler-level DMA-aware multi-objective dynamic SPM allocation",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-17T02:02:36.087969+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
