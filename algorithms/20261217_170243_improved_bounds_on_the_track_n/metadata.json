@@ -1,0 +1,12 @@
+{
+  "topic": "Improved Bounds on the Track Number of Planar and Beyond-Planar Graphs",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-17T17:02:43.922902+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
