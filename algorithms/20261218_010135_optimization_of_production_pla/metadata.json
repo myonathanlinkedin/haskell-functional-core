@@ -1,0 +1,12 @@
+{
+  "topic": "Optimization of production planning using integer linear programming method (case study)",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-18T01:01:35.263007+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
