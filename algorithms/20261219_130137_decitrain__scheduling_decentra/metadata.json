@@ -1,0 +1,12 @@
+{
+  "topic": "DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-19T13:01:37.756877+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
