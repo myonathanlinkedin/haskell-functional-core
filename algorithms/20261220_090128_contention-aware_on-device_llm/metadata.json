@@ -1,0 +1,13 @@
+{
+  "topic": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-20T09:01:28.521693+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "types.hs",
+    "engine.hs",
+    "main.hs"
+  ]
+}
