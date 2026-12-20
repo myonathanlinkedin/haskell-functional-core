@@ -1,0 +1,12 @@
+{
+  "topic": "Front Cover: Filter\u2010Sketch: A two\u2010layer sketch for entropy estimation in the data plane",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-20T13:01:28.907106+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
