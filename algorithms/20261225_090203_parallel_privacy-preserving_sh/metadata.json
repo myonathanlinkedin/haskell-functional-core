@@ -1,0 +1,12 @@
+{
+  "topic": "Parallel Privacy-Preserving Shortest Path Algorithms",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-25T09:02:03.013794+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
