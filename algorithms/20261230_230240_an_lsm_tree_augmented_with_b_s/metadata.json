@@ -1,0 +1,12 @@
+{
+  "topic": "An LSM Tree Augmented with B sup + /sup Tree on Nonvolatile Memory",
+  "language": "Haskell",
+  "extension": ".hs",
+  "category": "haskell",
+  "timestamp_utc": "2026-12-30T23:02:40.038558+00:00",
+  "source_file": "main.hs",
+  "files": [
+    "core.hs",
+    "main.hs"
+  ]
+}
